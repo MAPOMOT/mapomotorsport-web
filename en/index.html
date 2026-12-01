@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAPO Motorsport · Rally service team | Xevi Pons</title>
+<meta name="description" content="MAPO Motorsport: mechanical service, engineering and logistics for rally drivers. A team led by Xevi Pons, with its own circuit at La Codina (Barcelona).">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Cpath d='M9 25 15 7h6l-3 9h5l-9 9z' fill='%23FC4B08'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://mapomotorsport.com/en/">
+<link rel="alternate" hreflang="es" href="https://mapomotorsport.com/">
+<link rel="alternate" hreflang="ca" href="https://mapomotorsport.com/ca/">
+<link rel="alternate" hreflang="en" href="https://mapomotorsport.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://mapomotorsport.com/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="MAPO Motorsport">
+<meta property="og:description" content="Mechanical service, engineering and logistics for rally drivers.">
+<meta property="og:image" content="https://mapomotorsport.com/img/portada.jpg">
+<meta property="og:url" content="https://mapomotorsport.com/en/">
+<style>
+@font-face{font-family:Outfit;font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/outfit-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/outfit-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/outfit-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/outfit-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/outfit-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/outfit-latin-800-normal.woff2) format("woff2")}
+/* VOICE: un equipo de rallies serio y cercano; frases cortas, sin humo.
+   IDEA: el dossier de MAPO llevado a la pantalla: paneles negros cortados en diagonal, como la carpa de asistencia.
+   PICTURE: foto de la asistencia recortada en paralelogramo, cruzada por la red de líneas blancas del dossier.
+   COLOUR and TYPE: negro dominante, gris claro de apoyo, naranja MAPO #FC4B08 como único acento; Outfit (la letra del dossier).
+   LAYOUT: bandas a todo el ancho alternando negro y claro; contenido hasta 1240px; en móvil todo en una columna. */
+:root{color-scheme:dark;--bg:#000;--ink:#f2f2f3;--soft:#b9babd;--grey:#6D6E70;--light:#E6E7E8;--panel:#121314;--line:#2a2b2e;--or:#FC4B08;--or-ink:#ff6a2e;--paper:#fff;--paper-ink:#141414}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px);position:relative}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,64px);font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(30px,3.6vw,46px);font-weight:400;text-transform:uppercase;letter-spacing:.01em}
+h3{font-size:21px;font-weight:700;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}
+.or{color:var(--or)}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:1340px;margin:0 auto}
+.nav .logo img{height:34px;width:auto}
+.nav nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nav nav a{text-decoration:none;font-size:15px;color:var(--soft);padding:10px 12px;border-radius:6px}
+.nav nav a:hover{color:#fff;background:#1a1b1d}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;font:600 16px Outfit,system-ui,sans-serif;text-decoration:none;border:2px solid var(--or);background:var(--or);color:#000;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.nav .btn{min-height:42px;padding:8px 18px;font-size:15px}
+.menu{display:none}
+
+/* hero */
+.hero{padding:clamp(28px,5vw,72px) max(5vw,16px) clamp(40px,6vw,88px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.lead{font-size:clamp(18px,1.6vw,21px);color:var(--soft);margin:22px 0 30px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.shot{position:relative;aspect-ratio:4/3.3}
+.shot .ph{position:absolute;inset:0;clip-path:polygon(16% 0,100% 0,100% 100%,0 100%);overflow:hidden;background:#111}
+.shot .ph img{width:100%;height:100%;object-fit:cover;object-position:62% 60%}
+.shot svg.web{position:absolute;inset:-12% -8% -12% -20%;width:128%;height:124%;pointer-events:none}
+.shot .tag{position:absolute;left:4%;bottom:7%;background:var(--or);color:#000;font-weight:700;font-size:14px;padding:8px 14px 8px 18px;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+
+/* datos */
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.facts div{padding:22px 18px 22px 0;border-right:1px solid var(--line)}
+.facts div+div{padding-left:22px}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-size:clamp(24px,2.4vw,32px);font-weight:800;color:var(--or);line-height:1.1}
+.facts span{font-size:15px;color:var(--soft)}
+
+/* equipo (claro) */
+.light{background:var(--paper);color:var(--paper-ink)}
+.light::before{content:"";position:absolute;right:0;top:0;width:42%;height:100%;background:var(--light);clip-path:polygon(38% 0,100% 0,100% 100%,0 100%);pointer-events:none}
+.light>.wrap{position:relative;z-index:1}
+.team{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;position:relative}
+.team p{color:#3b3c3e}
+.team .quote{font-size:22px;font-weight:600;color:var(--or);margin:8px 0 20px}
+.team figure{margin:0;position:relative}
+.team figure img{width:100%;aspect-ratio:3/2;object-fit:cover;clip-path:polygon(0 0,100% 0,100% 100%,9% 100%)}
+.team figcaption,.cap{font-size:14px;color:var(--grey);margin-top:10px}
+.light h2{color:#000}
+
+/* servicios */
+.intro{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
+.intro p{color:var(--soft);margin:0}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
+.svc article{background:var(--panel);padding:clamp(24px,3vw,36px);display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;align-items:start}
+.svc svg{width:56px;height:56px}
+.svc p{color:var(--soft);margin:8px 0 0;font-size:16px}
+.svc .wide{grid-column:1/-1;grid-template-columns:56px minmax(0,1fr) minmax(0,.9fr);background:#16120f}
+.svc .wide img{width:100%;height:100%;min-height:180px;object-fit:cover;clip-path:polygon(10% 0,100% 0,100% 100%,0 100%)}
+
+/* metodo */
+.method{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+.method figure{margin:0}
+.method figure img{width:100%;aspect-ratio:4/5;object-fit:cover;clip-path:polygon(0 0,100% 0,88% 100%,0 100%)}
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:20px 0;border-top:1px solid #d6d7d9}
+.steps li:last-child{border-bottom:1px solid #d6d7d9}
+.steps li::before{content:"";width:28px;height:28px;margin-top:2px;background:var(--or);clip-path:polygon(30% 0,100% 0,70% 100%,0 100%)}
+.steps h3{color:#000}
+.steps p{margin:6px 0 0;color:#3b3c3e;font-size:16px}
+
+/* academia */
+.academy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.pair{display:grid;gap:12px}
+.pair img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.pair img:first-child{clip-path:polygon(0 0,100% 0,100% 100%,6% 100%)}
+.pair img:last-child{clip-path:polygon(0 0,94% 0,100% 100%,0 100%)}
+.academy h3{font-size:clamp(26px,2.6vw,34px);font-weight:300;text-transform:uppercase;color:var(--or);margin:22px 0 10px}
+.academy p{color:var(--soft)}
+.spec{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
+.spec b{display:block;font-size:30px;font-weight:800;color:#fff;line-height:1}
+.spec span{font-size:14px;color:var(--soft)}
+
+/* galeria */
+.gal-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.gal-ctl{display:flex;gap:10px}
+.gal-ctl button{width:48px;height:48px;border:2px solid #fff;background:transparent;color:#fff;font:700 20px Outfit,sans-serif;cursor:pointer;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.gal-ctl button:hover{background:var(--or);border-color:var(--or);color:#000}
+.gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-color:var(--grey) transparent}
+.gallery figure{flex:0 0 min(78vw,460px);margin:0;scroll-snap-align:start}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#111}
+.gallery figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+
+/* contacto */
+.contact{background:var(--or);color:#000;overflow:hidden}
+.contact::after{content:"";position:absolute;inset:0 0 0 auto;width:38%;background:#000;clip-path:polygon(30% 0,100% 0,100% 100%,0 100%);pointer-events:none}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;position:relative;z-index:1;align-items:center}
+.contact h2{color:#000;font-weight:700}
+.contact p{font-size:19px;margin-top:16px}
+.card{background:#000;color:#fff;padding:clamp(24px,3vw,36px);display:grid;gap:18px}
+.card .row{display:grid;gap:2px}
+.card small{color:var(--soft);font-size:14px}
+.card a,.card span.v{font-size:18px;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.card a:hover{color:var(--or)}
+.map{position:relative;aspect-ratio:16/10;background:#1a1b1d;border:1px solid var(--line);overflow:hidden}
+.map button{position:absolute;inset:0;width:100%;border:0;cursor:pointer;color:#fff;font:600 17px Outfit,system-ui,sans-serif;display:grid;place-content:center;gap:4px;background:repeating-linear-gradient(135deg,#17181a 0 18px,#1d1e21 18px 36px)}
+.map button span::before{content:"";display:inline-block;width:14px;height:14px;margin-right:10px;background:var(--or);clip-path:polygon(50% 100%,0 35%,15% 0,85% 0,100% 35%)}
+.map button small{color:var(--soft);font-weight:400;font-size:14px}
+.map button:hover span{color:var(--or)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.card a.maplink{font-size:15px;font-weight:500;color:var(--soft)}
+
+footer{padding:32px max(5vw,16px) 40px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:26px;width:auto}
+footer p{margin:0;max-width:none}
+
+
+.lang{display:flex;gap:2px;margin-left:8px;border:1px solid var(--line);border-radius:6px;padding:3px}
+.lang a{font-size:13px;font-weight:600;text-decoration:none;color:var(--soft);padding:6px 9px;border-radius:4px;min-width:34px;text-align:center;line-height:1.2}
+.lang a:hover{color:#fff;background:#1a1b1d}
+.lang a[aria-current]{background:var(--or);color:#000}
+@media(max-width:900px){.lang{margin-left:auto;order:3}.nav .menu{order:4;margin-left:8px}}
+@media(max-width:380px){.lang a{padding:6px 6px;min-width:28px}}
+@media(max-width:900px){
+ .hero .wrap,.team,.method,.academy,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .shot{max-width:640px;width:100%;margin:8px auto 0}
+ .shot svg.web{inset:0 -4% -6% -6%;width:110%;height:106%}
+ .facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .facts div{border-right:0;padding-left:0!important;border-bottom:1px solid var(--line)}
+ .facts div:nth-child(odd){border-right:1px solid var(--line)}
+ .facts div:nth-child(even){padding-left:18px!important}
+ .facts div:nth-last-child(-n+2){border-bottom:0}
+ .light::before{width:70%;opacity:.6}
+ .contact::after{display:none}
+ .method figure img{aspect-ratio:16/10}
+ .nav nav{display:none;position:absolute;top:100%;left:0;right:0;background:#000;flex-direction:column;padding:8px max(5vw,16px) 16px;border-bottom:1px solid var(--line)}
+ .nav nav.open{display:flex}
+ .nav nav a{padding:14px 8px;font-size:17px}
+ .menu{display:inline-flex;margin-left:auto;width:48px;height:48px;align-items:center;justify-content:center;background:transparent;border:1px solid var(--line);color:#fff;border-radius:6px;cursor:pointer}
+ .nav>.btn{display:none}
+}
+@media(max-width:600px){
+ .svc{grid-template-columns:minmax(0,1fr)}
+ .svc .wide{grid-template-columns:56px minmax(0,1fr)}
+ .svc .wide img{grid-column:1/-1}
+ .svc article{grid-template-columns:44px minmax(0,1fr);gap:14px}
+ .svc svg{width:44px;height:44px}
+ .nav .logo img{height:28px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.web path{animation:none!important}}
+.web path{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.4s ease-out forwards}
+.web path:nth-child(2){animation-delay:.2s}.web path:nth-child(3){animation-delay:.4s}.web path:nth-child(4){animation-delay:.6s}
+@keyframes draw{to{stroke-dashoffset:0}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SportsOrganization","name":"MAPO Motorsport","legalName":"MAPO MOTORSPORT S.L.","url":"https://mapomotorsport.com/en/","logo":"https://mapomotorsport.com/img/logo.svg","image":"https://mapomotorsport.com/img/portada.jpg","description":"Rally team providing mechanical service, engineering and logistics for drivers. Led by Xevi Pons, with its own circuit at La Codina.","sport":"Rally","email":"info@mapomotorsport.com","foundingDate":"2021","founder":{"@type":"Person","name":"Xevi Pons"},"address":{"@type":"PostalAddress","streetAddress":"Camí de les Farreres, s/n (Circuit de la Codina)","addressLocality":"Sant Bartomeu del Grau","addressRegion":"Barcelona","postalCode":"08503","addressCountry":"ES"},"sameAs":["https://www.instagram.com/mapomotorsport/"]}
+</script>
+</head>
+<body>
+
+<header>
+ <div class="nav">
+  <a class="logo" href="#inicio" aria-label="MAPO Motorsport, home"><img src="/img/logo.svg" alt="MAPO Motorsport" width="182" height="36"></a>
+  <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+   <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2"/></svg>
+  </button>
+  <nav id="menu" aria-label="Sections">
+   <a href="#equipo">Team</a>
+   <a href="#servicios">Services</a>
+   <a href="#metodo">How we work</a>
+   <a href="#academia">Academy</a>
+   <a href="#galeria">Gallery</a>
+   <a href="#contacto">Contact</a>
+  </nav>
+  <div class="lang" role="navigation" aria-label="Language"><a href="/" hreflang="es" lang="es" title="Castellano">ES</a><a href="/ca/" hreflang="ca" lang="ca" title="Català">CA</a><a href="/en/" hreflang="en" lang="en" title="English" aria-current="true">EN</a></div>
+  <a class="btn" href="#contacto">Get in touch</a>
+ </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <h1>You drive. <span class="or">We</span> take care of the rest.</h1>
+   <p class="lead">A rally team with mechanical service, engineering and logistics under one roof. From the first test to the final stage, your car arrives ready and you arrive relaxed.</p>
+   <div class="ctas">
+    <a class="btn" href="#contacto">Plan your season</a>
+    <a class="btn ghost" href="#servicios">See our services</a>
+   </div>
+  </div>
+  <div class="shot">
+   <div class="ph"><img src="/img/portada.jpg" alt="Toyota GR Yaris serviced by MAPO on a mountain road at sunset, with the sea in the background" width="1800" height="1200"></div>
+   <svg class="web" viewBox="0 0 600 560" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.1" stroke-opacity=".5">
+    <path d="M10 70 L250 10 L590 120 L470 330 L600 470"/>
+    <path d="M40 520 L210 300 L590 120 M210 300 L470 330"/>
+    <path d="M250 10 L330 210 L470 330 M330 210 L60 240"/>
+    <path d="M520 560 L470 330 M60 240 L210 300"/>
+   </svg>
+   <span class="tag">Rallye Costa de Almería</span>
+  </div>
+ </div>
+</section>
+
+<section class="facts" aria-label="MAPO at a glance">
+ <div class="wrap">
+  <div><b>2021</b><span>year founded</span></div>
+  <div><b>Xevi Pons</b><span>S2000 world champion at the helm</span></div>
+  <div><b>La Codina</b><span>our own circuit with multiple layouts</span></div>
+  <div><b>From national events to WRC</b><span>service wherever you race</span></div>
+ </div>
+</section>
+
+<section class="band light" id="equipo">
+ <div class="wrap team">
+  <div>
+   <h2>The team</h2>
+   <p class="quote">Attention to detail and quality at every rally.</p>
+   <p>MAPO Motorsport was founded in 2021 by <strong>Xevi Pons</strong>: S2000 world champion, winner of numerous national championships, Dakar driver and driver coach at the Xevi Pons Rally Academy.</p>
+   <p>That experience becomes a complete service for the driver: mechanics, engineering and logistics handled by one team, with a single point of contact and quick answers when the clock is ticking.</p>
+  </div>
+  <figure>
+   <img src="/img/podio.jpg" alt="Driver and co-driver celebrating on the podium with an orange Škoda prepared by MAPO" width="1100" height="733" loading="lazy">
+   <figcaption>Podium celebration with a car serviced by MAPO.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band" id="servicios">
+ <div class="wrap">
+  <div class="intro">
+   <h2>Services</h2>
+   <p>Everything a rally programme needs, without you having to coordinate anyone else.</p>
+  </div>
+  <div class="svc">
+   <article>
+    <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 8h40v40H8z" fill="#1d1e20"/><path d="M33 14a9 9 0 0 0-11 11L13 34l9 9 9-9a9 9 0 0 0 11-11l-6 6-6-2-2-6z" fill="#FC4B08"/></svg>
+    <div><h3>Mechanical service</h3><p>Mechanics with extensive competition experience who keep the car in top condition, aim for maximum reliability and react fast to anything unexpected.</p></div>
+   </article>
+   <article>
+    <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 8h40v40H8z" fill="#1d1e20"/><path d="M14 40l8-12 7 6 13-18" stroke="#FC4B08" stroke-width="4" fill="none"/><circle cx="42" cy="16" r="3" fill="#E6E7E8"/></svg>
+    <div><h3>Engineering and set-up</h3><p>We listen to your feedback after every stage and adjust the car so it responds the way you want. We advise you to get the most out of every event.</p></div>
+   </article>
+   <article>
+    <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 8h40v40H8z" fill="#1d1e20"/><path d="M12 20h22v14H12zM34 25h7l4 5v4H34z" fill="#FC4B08"/><circle cx="19" cy="37" r="3.5" fill="#E6E7E8"/><circle cx="39" cy="37" r="3.5" fill="#E6E7E8"/></svg>
+    <div><h3>Logistics</h3><p>We make sure the car, the equipment and the technical crew reach every rally on time, so all you have to think about is driving.</p></div>
+   </article>
+   <article>
+    <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 8h40v40H8z" fill="#1d1e20"/><path d="M14 18h28v20H14z" fill="none" stroke="#E6E7E8" stroke-width="3"/><circle cx="28" cy="28" r="6" fill="#FC4B08"/></svg>
+    <div><h3>Image and sponsorship</h3><p>Results off the stage count too. We help you with your image, your driver portfolio and finding sponsors.</p></div>
+   </article>
+   <article class="wide">
+    <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 8h40v40H8z" fill="#1d1e20"/><path d="M12 38l16-22 16 22z" fill="#FC4B08"/><path d="M22 38h12" stroke="#000" stroke-width="3"/></svg>
+    <div><h3>The full experience</h3><p>A good rally means a fast car and a good atmosphere in the service park. We include <strong>catering</strong> during the event and <strong>social media coverage</strong>. At <strong>WRC</strong> rounds we also support you with a <strong>recce</strong> service.</p></div>
+    <img src="/img/asistencia-noche.jpg" alt="MAPO service tent at night with a car being checked" width="1100" height="733" loading="lazy">
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band light" id="metodo">
+ <div class="wrap method">
+  <figure>
+   <img src="/img/carpa.jpg" alt="MAPO tent in the service park with a Škoda Rally2" width="1100" height="734" loading="lazy">
+  </figure>
+  <div>
+   <h2>How we work</h2>
+   <p style="margin-top:14px;color:#3b3c3e">Order and clarity: you always know what condition your car is in and what has been done to it.</p>
+   <ol class="steps">
+    <li><div><h3>A thorough check, every time</h3><p>During every event and after it, the whole car is checked, with nothing left for later.</p></div></li>
+    <li><div><h3>Everything is logged</h3><p>We track every part and its wear and keep it on record, so we can get ahead of problems before they appear.</p></div></li>
+    <li><div><h3>Miles before the clock starts</h3><p>We organise test and coaching days before the rally, because every mile you do beforehand is worth its weight in gold once the clock starts.</p></div></li>
+    <li><div><h3>A polished image</h3><p>As an option, we advise you on image, portfolio and sponsorship so your project also grows away from the stages.</p></div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="academia">
+ <div class="wrap academy">
+  <div class="pair">
+   <img src="/img/taller.jpg" alt="MAPO workshop with a white Škoda Rally2 and spare parts" width="1100" height="600" loading="lazy">
+   <img src="/img/la-codina.jpg" alt="Aerial view of a car driving on the gravel layout at Circuit La Codina" width="1100" height="739" loading="lazy">
+  </div>
+  <div>
+   <h2>Xevi Pons Rally Academy</h2>
+   <p style="margin-top:16px">Driver coaching with Xevi Pons, to sharpen your technique and arrive at every rally with the homework done.</p>
+   <h3>Circuit La Codina</h3>
+   <p>Our own circuit, designed for driving with maximum safety. It offers many variants and layouts, all highly technical, so every session can be tailored to what you need. Open since 2012, it holds all the required permits and environmental approvals, and its test area and paddock make it the ideal place for any kind of testing.</p>
+   <div class="spec">
+    <div><b>Variants</b><span>multiple technical layouts</span></div>
+    <div><b>2012</b><span>year opened</span></div>
+    <div><b>Paddock</b><span>and test area</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="galeria" style="padding-top:0">
+ <div class="wrap">
+  <div class="gal-head">
+   <h2>On the stages</h2>
+   <div class="gal-ctl"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button></div>
+  </div>
+  <div class="gallery" id="gallery" tabindex="0" aria-label="Photo gallery">
+   <figure><img src="/img/rally-asfalto.jpg" alt="Orange Škoda on tarmac with its wheels in the air" width="451" height="385" loading="lazy"><figcaption>Tarmac.</figcaption></figure>
+   <figure><img src="/img/tierra.jpg" alt="Škoda Rally2 sliding on gravel through a cloud of dust at sunset" width="1400" height="933" loading="lazy"><figcaption>Gravel.</figcaption></figure>
+   <figure><img src="/img/hero.jpg" alt="Blue and white Škoda Rally2 mid-jump" width="600" height="575" loading="lazy"><figcaption>Airborne.</figcaption></figure>
+   <figure><img src="/img/wrc-suecia.jpg" alt="Team celebrating on the podium at WRC Rally Sweden" width="451" height="376" loading="lazy"><figcaption>Rally Sweden, WRC.</figcaption></figure>
+   <figure><img src="/img/asistencia-carpa.jpg" alt="MAPO mechanic checking the brakes of a Toyota GR Yaris in the service tent" width="1400" height="933" loading="lazy"><figcaption>In the service park.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contacto">
+ <div class="wrap">
+  <div>
+   <h2>Shall we talk about your next rally?</h2>
+   <p>Tell us what car you drive, which championship you want to enter and what you need. We'll reply with a proposal tailored to you.</p>
+  </div>
+  <div class="card">
+   <div class="row"><small>Email</small><a href="mailto:info@mapomotorsport.com">info@mapomotorsport.com</a></div>
+   <div class="row"><small>Instagram</small><a href="https://www.instagram.com/mapomotorsport/">@mapomotorsport</a></div>
+   <div class="row"><small>Where we are</small><span class="v">Circuit de la Codina<br>Camí de les Farreres, s/n · Sant Bartomeu del Grau (Barcelona)</span></div>
+   <div class="map" id="map">
+    <button type="button" id="loadMap"><span>Show map</span><small>Google Maps will be loaded</small></button>
+   </div>
+   <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Circuit+La+Codina+Sant+Bartomeu+del+Grau">Open in Google Maps ↗</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <img src="/img/logo.svg" alt="MAPO Motorsport" width="132" height="26">
+  <p>MAPO MOTORSPORT S.L. · NIF B67728527 · C/ Migjorn, 15, 08503 Sant Bartomeu del Grau (Barcelona) · info@mapomotorsport.com</p>
+  <p>This website does not use its own cookies. The Google map only loads if you ask for it.</p>
+ </div>
+</footer>
+
+<script>
+{
+ const btn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+ btn.addEventListener('click',()=>{const o=menu.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+ menu.addEventListener('click',e=>{if(e.target.tagName==='A'){menu.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+ const g=document.getElementById('gallery');
+ const step=d=>{const f=g.querySelector('figure');const w=f?f.getBoundingClientRect().width+14:300;g.scrollBy({left:d*w,behavior:'smooth'})};
+ document.getElementById('prev').addEventListener('click',()=>step(-1));
+ document.getElementById('next').addEventListener('click',()=>step(1));
+ const lm=document.getElementById('loadMap');
+ lm.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.google.com/maps?q=Circuit+La+Codina,+Sant+Bartomeu+del+Grau&z=15&output=embed';f.title='Location of Circuit de la Codina on Google Maps';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';lm.replaceWith(f)});
+ g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+}
+</script>
+</body>
+</html>

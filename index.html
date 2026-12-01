@@ -7,19 +7,24 @@
 <meta name="description" content="MAPO Motorsport: asistencia mecánica, ingeniería y logística para pilotos de rally. Equipo dirigido por Xevi Pons, con circuito propio en La Codina (Barcelona).">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Cpath d='M9 25 15 7h6l-3 9h5l-9 9z' fill='%23FC4B08'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://mapomotorsport.com/">
+<link rel="alternate" hreflang="es" href="https://mapomotorsport.com/">
+<link rel="alternate" hreflang="ca" href="https://mapomotorsport.com/ca/">
+<link rel="alternate" hreflang="en" href="https://mapomotorsport.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://mapomotorsport.com/">
+<meta property="og:locale" content="es_ES">
 <meta property="og:title" content="MAPO Motorsport">
 <meta property="og:description" content="Asistencia mecánica, ingeniería y logística para pilotos de rally.">
 <meta property="og:image" content="https://mapomotorsport.com/img/portada.jpg">
 <meta property="og:url" content="https://mapomotorsport.com/">
 <style>
-@font-face{font-family:Outfit;font-style:normal;font-weight:300;font-display:swap;src:url(fonts/outfit-latin-300-normal.woff2) format("woff2")}
-@font-face{font-family:Outfit;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/outfit-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:Outfit;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/outfit-latin-500-normal.woff2) format("woff2")}
-@font-face{font-family:Outfit;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/outfit-latin-600-normal.woff2) format("woff2")}
-@font-face{font-family:Outfit;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/outfit-latin-700-normal.woff2) format("woff2")}
-@font-face{font-family:Outfit;font-style:normal;font-weight:800;font-display:swap;src:url(fonts/outfit-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/outfit-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/outfit-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/outfit-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/outfit-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/outfit-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/outfit-latin-800-normal.woff2) format("woff2")}
 /* VOICE: un equipo de rallies serio y cercano; frases cortas, sin humo.
    IDEA: el dossier de MAPO llevado a la pantalla: paneles negros cortados en diagonal, como la carpa de asistencia.
    PICTURE: foto de la asistencia recortada en paralelogramo, cruzada por la red de líneas blancas del dossier.
@@ -154,6 +159,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
 footer img{height:26px;width:auto}
 footer p{margin:0;max-width:none}
 
+
+.lang{display:flex;gap:2px;margin-left:8px;border:1px solid var(--line);border-radius:6px;padding:3px}
+.lang a{font-size:13px;font-weight:600;text-decoration:none;color:var(--soft);padding:6px 9px;border-radius:4px;min-width:34px;text-align:center;line-height:1.2}
+.lang a:hover{color:#fff;background:#1a1b1d}
+.lang a[aria-current]{background:var(--or);color:#000}
+@media(max-width:900px){.lang{margin-left:auto;order:3}.nav .menu{order:4;margin-left:8px}}
+@media(max-width:380px){.lang a{padding:6px 6px;min-width:28px}}
 @media(max-width:900px){
  .hero .wrap,.team,.method,.academy,.contact .wrap{grid-template-columns:minmax(0,1fr)}
  .shot{max-width:640px;width:100%;margin:8px auto 0}
@@ -193,7 +205,7 @@ footer p{margin:0;max-width:none}
 
 <header>
  <div class="nav">
-  <a class="logo" href="#inicio" aria-label="MAPO Motorsport, inicio"><img src="img/logo.svg" alt="MAPO Motorsport" width="182" height="36"></a>
+  <a class="logo" href="#inicio" aria-label="MAPO Motorsport, inicio"><img src="/img/logo.svg" alt="MAPO Motorsport" width="182" height="36"></a>
   <button class="menu" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
    <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2"/></svg>
   </button>
@@ -205,6 +217,7 @@ footer p{margin:0;max-width:none}
    <a href="#galeria">Galería</a>
    <a href="#contacto">Contacto</a>
   </nav>
+  <div class="lang" role="navigation" aria-label="Idioma"><a href="/" hreflang="es" lang="es" title="Castellano" aria-current="true">ES</a><a href="/ca/" hreflang="ca" lang="ca" title="Català">CA</a><a href="/en/" hreflang="en" lang="en" title="English">EN</a></div>
   <a class="btn" href="#contacto">Contactar</a>
  </div>
 </header>
@@ -221,7 +234,7 @@ footer p{margin:0;max-width:none}
    </div>
   </div>
   <div class="shot">
-   <div class="ph"><img src="img/portada.jpg" alt="Toyota GR Yaris asistido por MAPO en una carretera de montaña al atardecer, con el mar al fondo" width="1800" height="1200"></div>
+   <div class="ph"><img src="/img/portada.jpg" alt="Toyota GR Yaris asistido por MAPO en una carretera de montaña al atardecer, con el mar al fondo" width="1800" height="1200"></div>
    <svg class="web" viewBox="0 0 600 560" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.1" stroke-opacity=".5">
     <path d="M10 70 L250 10 L590 120 L470 330 L600 470"/>
     <path d="M40 520 L210 300 L590 120 M210 300 L470 330"/>
@@ -251,7 +264,7 @@ footer p{margin:0;max-width:none}
    <p>Esa experiencia se traduce en un servicio completo para el piloto: mecánica, ingeniería y logística resueltas por un mismo equipo, con un único interlocutor y respuestas rápidas cuando el reloj aprieta.</p>
   </div>
   <figure>
-   <img src="img/podio.jpg" alt="Piloto y copiloto celebrando en el podio con un Škoda naranja preparado por MAPO" width="1100" height="733" loading="lazy">
+   <img src="/img/podio.jpg" alt="Piloto y copiloto celebrando en el podio con un Škoda naranja preparado por MAPO" width="1100" height="733" loading="lazy">
    <figcaption>Celebración en el podio con un coche asistido por MAPO.</figcaption>
   </figure>
  </div>
@@ -283,7 +296,7 @@ footer p{margin:0;max-width:none}
    <article class="wide">
     <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 8h40v40H8z" fill="#1d1e20"/><path d="M12 38l16-22 16 22z" fill="#FC4B08"/><path d="M22 38h12" stroke="#000" stroke-width="3"/></svg>
     <div><h3>Experiencia completa</h3><p>Un buen rally es un coche rápido y también un buen ambiente en la asistencia. Incluimos <strong>catering</strong> durante el evento y <strong>seguimiento en redes sociales</strong> de la prueba. En las citas del <strong>WRC</strong>, además, te acompañamos con un servicio de <strong>reconocimientos</strong>.</p></div>
-    <img src="img/asistencia-noche.jpg" alt="Carpa de asistencia de MAPO de noche con un coche en revisión" width="1100" height="733" loading="lazy">
+    <img src="/img/asistencia-noche.jpg" alt="Carpa de asistencia de MAPO de noche con un coche en revisión" width="1100" height="733" loading="lazy">
    </article>
   </div>
  </div>
@@ -292,7 +305,7 @@ footer p{margin:0;max-width:none}
 <section class="band light" id="metodo">
  <div class="wrap method">
   <figure>
-   <img src="img/carpa.jpg" alt="Carpa de MAPO en el parque de asistencia con un Škoda Rally2" width="1100" height="734" loading="lazy">
+   <img src="/img/carpa.jpg" alt="Carpa de MAPO en el parque de asistencia con un Škoda Rally2" width="1100" height="734" loading="lazy">
   </figure>
   <div>
    <h2>Cómo trabajamos</h2>
@@ -310,8 +323,8 @@ footer p{margin:0;max-width:none}
 <section class="band" id="academia">
  <div class="wrap academy">
   <div class="pair">
-   <img src="img/taller.jpg" alt="Taller de MAPO con un Škoda Rally2 blanco y piezas de recambio" width="1100" height="600" loading="lazy">
-   <img src="img/la-codina.jpg" alt="Vista aérea de un coche rodando en el trazado de tierra del Circuit La Codina" width="1100" height="739" loading="lazy">
+   <img src="/img/taller.jpg" alt="Taller de MAPO con un Škoda Rally2 blanco y piezas de recambio" width="1100" height="600" loading="lazy">
+   <img src="/img/la-codina.jpg" alt="Vista aérea de un coche rodando en el trazado de tierra del Circuit La Codina" width="1100" height="739" loading="lazy">
   </div>
   <div>
    <h2>Xevi Pons Rally Academy</h2>
@@ -334,11 +347,11 @@ footer p{margin:0;max-width:none}
    <div class="gal-ctl"><button id="prev" aria-label="Foto anterior">‹</button><button id="next" aria-label="Foto siguiente">›</button></div>
   </div>
   <div class="gallery" id="gallery" tabindex="0" aria-label="Galería de fotos">
-   <figure><img src="img/rally-asfalto.jpg" alt="Škoda naranja en asfalto con las ruedas en el aire" width="451" height="385" loading="lazy"><figcaption>Asfalto.</figcaption></figure>
-   <figure><img src="img/tierra.jpg" alt="Škoda Rally2 derrapando sobre tierra entre una nube de polvo al atardecer" width="1400" height="933" loading="lazy"><figcaption>Tierra.</figcaption></figure>
-   <figure><img src="img/hero.jpg" alt="Škoda Rally2 azul y blanco en pleno salto" width="600" height="575" loading="lazy"><figcaption>En el aire.</figcaption></figure>
-   <figure><img src="img/wrc-suecia.jpg" alt="Equipo celebrando en el podio del Rally Sweden del WRC" width="451" height="376" loading="lazy"><figcaption>Rally Sweden, WRC.</figcaption></figure>
-   <figure><img src="img/asistencia-carpa.jpg" alt="Mecánico de MAPO revisando los frenos de un Toyota GR Yaris en la carpa de asistencia" width="1400" height="933" loading="lazy"><figcaption>En la asistencia.</figcaption></figure>
+   <figure><img src="/img/rally-asfalto.jpg" alt="Škoda naranja en asfalto con las ruedas en el aire" width="451" height="385" loading="lazy"><figcaption>Asfalto.</figcaption></figure>
+   <figure><img src="/img/tierra.jpg" alt="Škoda Rally2 derrapando sobre tierra entre una nube de polvo al atardecer" width="1400" height="933" loading="lazy"><figcaption>Tierra.</figcaption></figure>
+   <figure><img src="/img/hero.jpg" alt="Škoda Rally2 azul y blanco en pleno salto" width="600" height="575" loading="lazy"><figcaption>En el aire.</figcaption></figure>
+   <figure><img src="/img/wrc-suecia.jpg" alt="Equipo celebrando en el podio del Rally Sweden del WRC" width="451" height="376" loading="lazy"><figcaption>Rally Sweden, WRC.</figcaption></figure>
+   <figure><img src="/img/asistencia-carpa.jpg" alt="Mecánico de MAPO revisando los frenos de un Toyota GR Yaris en la carpa de asistencia" width="1400" height="933" loading="lazy"><figcaption>En la asistencia.</figcaption></figure>
   </div>
  </div>
 </section>
@@ -364,7 +377,7 @@ footer p{margin:0;max-width:none}
 
 <footer>
  <div class="wrap">
-  <img src="img/logo.svg" alt="MAPO Motorsport" width="132" height="26">
+  <img src="/img/logo.svg" alt="MAPO Motorsport" width="132" height="26">
   <p>MAPO MOTORSPORT S.L. · NIF B67728527 · C/ Migjorn, 15, 08503 Sant Bartomeu del Grau (Barcelona) · info@mapomotorsport.com</p>
   <p>Esta web no utiliza cookies propias. El mapa de Google solo se carga si lo pides.</p>
  </div>

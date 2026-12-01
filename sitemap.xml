@@ -1,4 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mapomotorsport.com/</loc><lastmod>2026-11-25</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mapomotorsport.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mapomotorsport.com/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mapomotorsport.com/ca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mapomotorsport.com/en/"/>
+  </url>
+  <url>
+    <loc>https://mapomotorsport.com/ca/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mapomotorsport.com/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mapomotorsport.com/ca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mapomotorsport.com/en/"/>
+  </url>
+  <url>
+    <loc>https://mapomotorsport.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mapomotorsport.com/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mapomotorsport.com/ca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mapomotorsport.com/en/"/>
+  </url>
 </urlset>
